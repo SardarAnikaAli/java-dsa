@@ -1,5 +1,4 @@
 # 1 Linear Search
-
 ## Problem
 Find the target value in an array. Return its index if found; otherwise, return -1.
 
@@ -87,3 +86,38 @@ Setting `a[i] = 0` in this situation would erase the non-zero element.
 - In-place array modification
 - Preserving the relative order of elements
 - Avoiding accidental overwriting of array values
+
+# 4 Valid Palindrome
+## Problem
+Given a string, determine whether it reads the same forward and backward.
+For this problem, the string contains only lowercase letters, with no spaces or punctuation.
+Return `true` if it is a palindrome; otherwise, return `false`.
+
+## Examples
+| Input     | Output   |
+|-----------|----------|
+| `"madam"` | `true`   |
+| `"level"` | `true`   |
+| `"java"`  | `false`  |
+| `"a"`     | `true`   |
+| `""`      | `true`   |
+
+## Approach: Two-Pointer Technique
+1. Initialize `left = 0`.
+2. Initialize `right = s.length() - 1`.
+3. Run a loop while `left < right`.
+4. Compare the characters at both pointers using `s.charAt(index)`.
+5. If the characters are different, return `false`.
+6. If they match, increment `left` and decrement `right`.
+7. If all comparisons match, return `true`.
+
+## Complexity
+- Time Complexity: O(n)
+- Auxiliary Space Complexity: O(1)
+
+## Key Learning
+- String character access using `charAt()`
+- Two-pointer technique
+- Comparing characters
+- Returning boolean values
+- Empty and single-character strings are palindromes
